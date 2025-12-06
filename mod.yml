@@ -1,0 +1,93 @@
+title: Alternate Struggle Orbs
+description: Swaps the Blue & Red Struggle orbs with the Yellow & UNUSED Green orb!
+assets:
+#PC ONLY
+#Texts
+- name: remastered/msn/us/TT04_MS00.bar/US_TT04_MS00_bar3.png
+  multi:
+  - name: remastered/msn/gr/TT04_MS00.bar/US_TT04_MS00_bar3.png
+  - name: remastered/msn/it/TT04_MS00.bar/US_TT04_MS00_bar3.png
+  - name: remastered/msn/sp/TT04_MS00.bar/US_TT04_MS00_bar3.png
+  - name: remastered/msn/uk/TT04_MS00.bar/US_TT04_MS00_bar3.png
+  - name: remastered/msn/fr/TT04_MS00.bar/US_TT04_MS00_bar3.png
+  - name: remastered/msn/us/TT04_MS01.bar/US_TT04_MS01_bar3.png
+  - name: remastered/msn/it/TT04_MS01.bar/US_TT04_MS01_bar3.png
+  - name: remastered/msn/sp/TT04_MS01.bar/US_TT04_MS01_bar3.png
+  - name: remastered/msn/uk/TT04_MS01.bar/US_TT04_MS01_bar3.png
+  - name: remastered/msn/fr/TT04_MS01.bar/US_TT04_MS01_bar3.png
+  - name: remastered/msn/gr/TT04_MS01.bar/US_TT04_MS01_bar3.png
+  - name: remastered/msn/us/TT04_MS02.bar/US_TT04_MS02_bar3.png
+  - name: remastered/msn/it/TT04_MS02.bar/US_TT04_MS02_bar3.png
+  - name: remastered/msn/sp/TT04_MS02.bar/US_TT04_MS02_bar3.png
+  - name: remastered/msn/uk/TT04_MS02.bar/US_TT04_MS02_bar3.png
+  - name: remastered/msn/fr/TT04_MS02.bar/US_TT04_MS02_bar3.png
+  - name: remastered/msn/gr/TT04_MS02.bar/US_TT04_MS02_bar3.png
+  - name: remastered/msn/us/TT05_MS401.bar/US_TT05_MS401_bar3.png
+  - name: remastered/msn/it/TT05_MS401.bar/US_TT05_MS401_bar3.png
+  - name: remastered/msn/sp/TT05_MS401.bar/US_TT05_MS401_bar3.png
+  - name: remastered/msn/uk/TT05_MS401.bar/US_TT05_MS401_bar3.png
+  - name: remastered/msn/fr/TT05_MS401.bar/US_TT05_MS401_bar3.png
+  - name: remastered/msn/gr/TT05_MS401.bar/US_TT05_MS401_bar3.png
+  - name: remastered/msn/us/TT05_MS402.bar/US_TT05_MS402_bar3.png
+  - name: remastered/msn/it/TT05_MS402.bar/US_TT05_MS402_bar3.png
+  - name: remastered/msn/sp/TT05_MS402.bar/US_TT05_MS402_bar3.png
+  - name: remastered/msn/uk/TT05_MS402.bar/US_TT05_MS402_bar3.png
+  - name: remastered/msn/fr/TT05_MS402.bar/US_TT05_MS402_bar3.png
+  - name: remastered/msn/gr/TT05_MS402.bar/US_TT05_MS402_bar3.png
+  - name: remastered/msn/us/TT05_MS405.bar/US_TT05_MS405_bar3.png
+  - name: remastered/msn/it/TT05_MS405.bar/US_TT05_MS405_bar3.png
+  - name: remastered/msn/sp/TT05_MS405.bar/US_TT05_MS405_bar3.png
+  - name: remastered/msn/uk/TT05_MS405.bar/US_TT05_MS405_bar3.png
+  - name: remastered/msn/fr/TT05_MS405.bar/US_TT05_MS405_bar3.png
+  - name: remastered/msn/gr/TT05_MS405.bar/US_TT05_MS405_bar3.png
+  method: copy
+  source:
+  - name: HUD Orbs/Green Orbs.png
+- name: remastered/msn/us/TT04_MS00.bar/US_TT04_MS00_bar4.png
+  multi:
+  - name: remastered/msn/gr/TT04_MS00.bar/US_TT04_MS00_bar4.png
+  - name: remastered/msn/it/TT04_MS00.bar/US_TT04_MS00_bar4.png
+  - name: remastered/msn/sp/TT04_MS00.bar/US_TT04_MS00_bar4.png
+  - name: remastered/msn/uk/TT04_MS00.bar/US_TT04_MS00_bar4.png
+  - name: remastered/msn/fr/TT04_MS00.bar/US_TT04_MS00_bar4.png
+  - name: remastered/msn/us/TT04_MS01.bar/US_TT04_MS01_bar4.png
+  - name: remastered/msn/it/TT04_MS01.bar/US_TT04_MS01_bar4.png
+  - name: remastered/msn/sp/TT04_MS01.bar/US_TT04_MS01_bar4.png
+  - name: remastered/msn/uk/TT04_MS01.bar/US_TT04_MS01_bar4.png
+  - name: remastered/msn/fr/TT04_MS01.bar/US_TT04_MS01_bar4.png
+  - name: remastered/msn/gr/TT04_MS01.bar/US_TT04_MS01_bar4.png
+  - name: remastered/msn/us/TT04_MS02.bar/US_TT04_MS02_bar4.png
+  - name: remastered/msn/it/TT04_MS02.bar/US_TT04_MS02_bar4.png
+  - name: remastered/msn/sp/TT04_MS02.bar/US_TT04_MS02_bar4.png
+  - name: remastered/msn/uk/TT04_MS02.bar/US_TT04_MS02_bar4.png
+  - name: remastered/msn/fr/TT04_MS02.bar/US_TT04_MS02_bar4.png
+  - name: remastered/msn/gr/TT04_MS02.bar/US_TT04_MS02_bar4.png
+  - name: remastered/msn/us/TT05_MS401.bar/US_TT05_MS401_bar4.png
+  - name: remastered/msn/it/TT05_MS401.bar/US_TT05_MS401_bar4.png
+  - name: remastered/msn/sp/TT05_MS401.bar/US_TT05_MS401_bar4.png
+  - name: remastered/msn/uk/TT05_MS401.bar/US_TT05_MS401_bar4.png
+  - name: remastered/msn/fr/TT05_MS401.bar/US_TT05_MS401_bar4.png
+  - name: remastered/msn/gr/TT05_MS401.bar/US_TT05_MS401_bar4.png
+  - name: remastered/msn/us/TT05_MS402.bar/US_TT05_MS402_bar4.png
+  - name: remastered/msn/it/TT05_MS402.bar/US_TT05_MS402_bar4.png
+  - name: remastered/msn/sp/TT05_MS402.bar/US_TT05_MS402_bar4.png
+  - name: remastered/msn/uk/TT05_MS402.bar/US_TT05_MS402_bar4.png
+  - name: remastered/msn/fr/TT05_MS402.bar/US_TT05_MS402_bar4.png
+  - name: remastered/msn/gr/TT05_MS402.bar/US_TT05_MS402_bar4.png
+  - name: remastered/msn/us/TT05_MS405.bar/US_TT05_MS405_bar4.png
+  - name: remastered/msn/it/TT05_MS405.bar/US_TT05_MS405_bar4.png
+  - name: remastered/msn/sp/TT05_MS405.bar/US_TT05_MS405_bar4.png
+  - name: remastered/msn/uk/TT05_MS405.bar/US_TT05_MS405_bar4.png
+  - name: remastered/msn/fr/TT05_MS405.bar/US_TT05_MS405_bar4.png
+  - name: remastered/msn/gr/TT05_MS405.bar/US_TT05_MS405_bar4.png
+  method: copy
+  source:
+  - name: HUD Orbs/Yellow Orbs.png
+- name: remastered/obj/PRIZE_TT.mdlx/-0.dds
+  method: copy
+  source:
+  - name: Dropped Orbs/-0.dds
+- name: remastered/obj/PRIZE_TT.mdlx/-1.dds
+  method: copy
+  source:
+  - name: Dropped Orbs/-1.dds
